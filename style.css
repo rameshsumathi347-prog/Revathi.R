@@ -1,0 +1,116 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+/* Body */
+body {
+  background-color: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  border-bottom: 1px solid #eee;
+}
+
+.logo h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo p {
+  font-size: 14px;
+  color: #666;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #000;
+}
+
+/* About Section */
+.about {
+  padding: 60px 10%;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  background-color: #faf6f6;
+}
+
+.about-img img {
+  width: 280px;
+  border-radius: 5px;
+}
+
+.about-text h4 {
+  font-size: 12px;
+  color: #999;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.about-text h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.about-text p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Links Section */
+.links {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.links .btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  border: 1px solid #333;
+  text-decoration: none;
+  color: #222;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.links .btn:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #666;
+}
